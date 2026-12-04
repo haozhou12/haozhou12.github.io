@@ -7,6 +7,8 @@ main:
     url: /research/
   - title: "Publications"
     url: /publications/
+  - title: "中文"
+    url: /zh/
   - title: "Projects"
     url: /projects/
   - title: "Recruiting"

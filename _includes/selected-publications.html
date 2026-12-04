@@ -1,0 +1,5 @@
+<ol>
+{% for paper in site.data.selected_publications %}
+  <li>{{ paper.authors | replace: "Hao Zhou", "<strong>Hao Zhou</strong>" | replace: "周浩", "<strong>周浩</strong>" }}. <a href="{{ paper.url }}">{{ paper.title }}</a>. <em>{{ paper.venue }}</em>.</li>
+{% endfor %}
+</ol>
