@@ -21,14 +21,19 @@ Prospective students in **Cyberspace Security** and **Computer Technology** are 
 
 ## News
 
+- **2026.11**: Awarded Open Project **A2654**, *Verifiable Accounting Methods for Personalized Privacy Claims in Cross-Domain Federated Learning*, by the State Key Laboratory of Blockchain and Data Security, Zhejiang University ([official announcement](https://bcds.zju.edu.cn/2026/1103/c85572a3222237/page.htm)).
 - **2026**: Our paper *Budget-Conditioned Clipping Policies for Differentially Private Federated Learning* was accepted as a NeurIPS 2026 main-track poster.
 - **2026.09**: *Safety Anchor: Defending Harmful Fine-tuning via Geometric Bottlenecks* was published at ICML 2026.
-- **2026.09**: *Privacy-Preserving and Verifiable Federated Learning Framework for Biometric Authentication at the Edge* appeared in IEEE Transactions on Services Computing.
 - **2026.05**: *Robust Privacy-Preserving Federated Learning for Edge Computing With New Client Integration* appeared in IEEE Transactions on Dependable and Secure Computing.
 - **2025.11**: Our poster *Adaptive Gradient Clipping with Personalized Differential Privacy for Heterogeneous Federated Learning* appeared at ACM CCS 2025.
 - **2025.07**: Selected for the Jiangsu Young Science and Technology Talent Support Program.
 - **2024**: Joined the School of Computer Science, Nanjing University of Posts and Telecommunications as a Lecturer.
 - **2024.06**: Received the Ph.D. degree in Information Security from Nanjing University of Posts and Telecommunications.
+
+## First-author papers in IEEE Transactions on Services Computing
+
+- *Privacy-Preserving and Verifiable Federated Learning Framework for Biometric Authentication at the Edge*. Published in 2026, 19(5), pp. 3212–3225. [DOI](https://doi.org/10.1109/TSC.2026.3686112)
+- *Robust Federated Learning for Privacy Preservation and Efficiency in Edge Computing*. Published in 2025, 18(3), pp. 1739–1752. [DOI](https://doi.org/10.1109/TSC.2025.3562359)
 
 ## Biography
 
@@ -36,6 +41,7 @@ I received my Ph.D. in Information Security from Nanjing University of Posts and
 
 ## Awards
 
+- Outstanding Doctoral Dissertation Award, Jiangsu Cyberspace Security Association, 2026.
 - Excellent Doctoral Dissertation, Jiangsu Computer Society, 2025 annual award.
 - Jiangsu Young Science and Technology Talent Support Program, 2025.
 - Active Trade Union Member, Nanjing University of Posts and Telecommunications, 2025 annual award.

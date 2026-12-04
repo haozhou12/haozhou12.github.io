@@ -6,7 +6,7 @@
   title: "Safety Anchor: Defending Harmful Fine-tuning via Geometric Bottlenecks"
   venue: "ICML 2026, PMLR 306:81513–81530"
   url: "https://proceedings.mlr.press/v306/lu26ac.html"
-- authors: "Hao Zhou; Lin Li; Hua Dai; Geng Yang; Fusen Guo; Chao Chen"
+- authors: "Hao Zhou; Lin Li; Geng Yang; Hua Dai; Fusen Guo; Chao Chen"
   title: "Privacy-Preserving and Verifiable Federated Learning Framework for Biometric Authentication at the Edge"
   venue: "IEEE Transactions on Services Computing, 19(5):3212–3225, 2026"
   url: "https://doi.org/10.1109/TSC.2026.3686112"

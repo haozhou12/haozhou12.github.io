@@ -7,6 +7,8 @@ author_profile: true
 
 ## Selected Research Projects
 
+- **[Verifiable Accounting Methods for Personalized Privacy Claims in Cross-Domain Federated Learning](https://bcds.zju.edu.cn/2026/1103/c85572a3222237/page.htm)** (Project No. **A2654**), 2026 Open Project, State Key Laboratory of Blockchain and Data Security, Zhejiang University. Principal Investigator.
+
 - **Research on Key Methods of Differential Privacy Protection in Dynamic Edge Federated Learning**  
   Natural Science Foundation Youth Program of Jiangsu Province.
 
